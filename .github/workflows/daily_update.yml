@@ -6,6 +6,8 @@ on:
   schedule:
     - cron: "30 3 * * *"   # 09:00 India time
   workflow_dispatch:       # also runnable by hand from the Actions tab
+  push:                    # and whenever new code is pushed
+    branches: [main]
 
 permissions:
   contents: write
