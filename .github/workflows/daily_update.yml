@@ -16,7 +16,7 @@ permissions:
 
 concurrency:
   group: daily-update
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   update:
@@ -29,6 +29,9 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Download today's prices
+        # If the download is slow or fails, publish with the data already in the repository
+        continue-on-error: true
+        timeout-minutes: 10
         env:
           DATA_GOV_API_KEY: ${{ secrets.DATA_GOV_API_KEY }}
         run: python -m etl.fetch --today
