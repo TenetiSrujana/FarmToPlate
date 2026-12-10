@@ -1,0 +1,18 @@
+#!/bin/bash
+# Refresh the website with today's prices from this computer, then publish it.
+# (data.gov.in usually blocks GitHub's servers, so the fresh download runs here.)
+#   ./update_and_publish.sh
+set -e
+cd "$(dirname "$0")"
+PY=.venv/bin/python
+[ -x "$PY" ] || PY=python3
+$PY -m etl.fetch --today
+$PY -m etl.load
+$PY -m reports.build_excel
+$PY -m web.export
+$PY -m pytest -q
+git add data/raw reports/FarmToPlate_Report.xlsx web/data/site.json
+git diff --cached --quiet && { echo "No new prices today."; exit 0; }
+git commit -q -m "Daily price update $(date +%F)"
+git push -q
+echo "Published. The website updates in about 2 minutes."

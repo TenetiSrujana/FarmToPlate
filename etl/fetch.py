@@ -10,6 +10,7 @@ open data API and saves them as raw CSV files, one per vegetable.
 The government server is slow and sometimes refuses requests, so every page is saved
 to a ".partial" file as it arrives. If the download stops, run it again: it resumes.
 """
+import os
 import argparse
 import csv
 import sys
@@ -27,7 +28,7 @@ API = "https://api.data.gov.in/resource/{}"
 HEADERS = {"User-Agent": "curl/8.7.1 FarmToPlate-open-data", "Connection": "close"}
 
 
-def get_page(resource, filters, offset, limit, attempts=30):
+def get_page(resource, filters, offset, limit, attempts=int(os.getenv("FETCH_ATTEMPTS", "30"))):
     """One API call. The server rejects the default python-requests User-Agent and
     sometimes hangs or refuses, so use short timeouts and keep retrying patiently."""
     params = {"api-key": config.API_KEY, "format": "json", "limit": limit, "offset": offset}

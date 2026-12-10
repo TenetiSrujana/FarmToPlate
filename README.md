@@ -15,7 +15,7 @@ A farmer near Hyderabad sells tomatoes at the mandi for around ₹10–20 a kilo
 | | "Where are farmers losing out?" | **Volatility hotspots** by district, **same-day market price gaps**, **K-means market segments** |
 
 ### 🌐 The website
-🔗 **Live site:** https://tenetisrujana.github.io/FarmToPlate/ (rebuilt every morning from new government data)
+🔗 **Live site:** https://tenetisrujana.github.io/FarmToPlate/ (rebuilt from new government data)
 
 Everything above, plus:
 - **English, Telugu and Hindi**, light and dark themes, works on phones.
@@ -123,6 +123,7 @@ python -m http.server 8000 -d web    # website at http://localhost:8000
 2. In the repository: **Settings → Pages → Source: GitHub Actions**.
 3. **Settings → Secrets and variables → Actions → New repository secret**: name `DATA_GOV_API_KEY`, value = your key.
 4. **Actions → Daily price update → Run workflow**. After it finishes, the site is live at `https://<your-username>.github.io/FarmToPlate/` and refreshes every morning at 9:00 IST.
+5. **Fresh prices:** data.gov.in often blocks servers outside India, including GitHub's. If the morning job can't download, run `./update_and_publish.sh` on your own computer. It downloads today's prices, rebuilds everything and pushes, and the site updates in about 2 minutes.
 
 ### 🔑 Faster downloads with your own free API key
 The built-in public sample key returns only 10 rows per request and allows one request at a time, so a full download takes hours. Register free at [data.gov.in](https://data.gov.in) (login with Jan Parichay), open **My Account → API Key → Generate Key**, then:

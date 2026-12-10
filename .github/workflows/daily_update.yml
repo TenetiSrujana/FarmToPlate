@@ -29,11 +29,13 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Download today's prices
-        # If the download is slow or fails, publish with the data already in the repository
+        # data.gov.in often refuses connections from servers outside India. If so, give up quickly
+        # and publish with the data already in the repository (./update_and_publish.sh refreshes it).
         continue-on-error: true
-        timeout-minutes: 10
+        timeout-minutes: 4
         env:
           DATA_GOV_API_KEY: ${{ secrets.DATA_GOV_API_KEY }}
+          FETCH_ATTEMPTS: "4"
         run: python -m etl.fetch --today
       - name: Rebuild database and report
         run: |
