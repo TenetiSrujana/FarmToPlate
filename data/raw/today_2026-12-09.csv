@@ -1,0 +1,21 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price
+Telangana,Siddipet,Vantamamidi APMC,Cucumbar(Kheera),Cucumbar,Local,09/12/2026,1000,1500,1250
+Telangana,Siddipet,Vantamamidi APMC,French Beans(Frasbean),French Beans (Frasbean),Local,09/12/2026,2500,3800,3150
+Telangana,Siddipet,Vantamamidi APMC,Onion Green,Onion Green,Local,09/12/2026,1200,1800,1500
+Telangana,Siddipet,Vantamamidi APMC,Ridgeguard(Tori),Ridgeguard(Tori),Local,09/12/2026,1800,2500,2150
+Telangana,Siddipet,Vantamamidi APMC,Tomato,Tomato,Local,09/12/2026,700,700,700
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Swarna Masuri (New),FAQ,09/12/2026,3200,3200,3200
+Telangana,Karimnagar,Huzzurabad APMC,Paddy(Fine/Superfine/Grade A),MTU-1010,FAQ,09/12/2026,2461,2461,2461
+Telangana,Khammam,"Sattupalli (Ramalayam),RBZ",Tomato,Tomato,FAQ,09/12/2026,3000,3000,3000
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,Deshi,FAQ,09/12/2026,3000,3000,3000
+Telangana,Siddipet,Vantamamidi APMC,Potato,Potato,Local,09/12/2026,1600,1600,1600
+Telangana,Siddipet,Vantamamidi APMC,Brinjal,Brinjal,Local,09/12/2026,1200,2500,1850
+Telangana,Siddipet,Vantamamidi APMC,Pumpkin,Pumpkin,Local,09/12/2026,700,1000,850
+Telangana,Siddipet,Vantamamidi APMC,Groundnut pods(raw),Groundnut pods (raw),Local,09/12/2026,3000,4000,3500
+Telangana,Siddipet,Vantamamidi APMC,Bottle gourd,Bottle Gourd,Local,09/12/2026,500,700,600
+Telangana,Siddipet,Vantamamidi APMC,Field Pea,Field Pea,Local,09/12/2026,2500,3800,3150
+Telangana,Siddipet,Vantamamidi APMC,Bitter gourd,Bitter Gourd,Local,09/12/2026,2000,3000,2500
+Telangana,Siddipet,Vantamamidi APMC,Cabbage,Cabbage,Local,09/12/2026,500,800,650
+Telangana,Siddipet,Vantamamidi APMC,Bhindi(Ladies Finger),Bhindi,Local,09/12/2026,2500,3500,3000
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Samba Masuri,FAQ,09/12/2026,3500,3500,3500
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Cotton,Cotton (Unginned),FAQ,09/12/2026,9200,9200,9200

@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FarmToPlate · Hyderabad vegetable prices</title>
+<meta name="description" content="Fair vegetable prices for Hyderabad shoppers, better selling decisions for Telangana farmers, and early price warnings for government - from official mandi data, updated daily.">
+<meta property="og:title" content="FarmToPlate · Fair vegetable prices for Hyderabad">
+<meta property="og:description" content="Is the shop price fair? Where should a farmer sell? Which price is about to spike? Answers from official Telangana mandi data, updated daily.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#17804a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥕</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Telugu:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="FarmToPlate home">
+    <span class="logo">🥕</span><span class="brand-name">Farm<b>To</b>Plate</span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#home" data-i18n="nav_home">Today</a>
+    <a href="#shop" data-i18n="nav_shop">Shoppers</a>
+    <a href="#farm" data-i18n="nav_farm">Farmers</a>
+    <a href="#gov" data-i18n="nav_gov">Government</a>
+    <a href="#lab" data-i18n="nav_lab">Data Lab</a>
+    <a href="#about" data-i18n="nav_about">About</a>
+  </nav>
+  <div class="tools">
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="en" class="on">EN</button><button data-lang="te">తె</button><button data-lang="hi">हि</button>
+    </div>
+    <button class="icon-btn" id="themeBtn" aria-label="Switch light or dark theme">🌙</button>
+  </div>
+</header>
+
+<div class="ticker" aria-label="Today's mandi prices"><div class="ticker-track" id="ticker"></div></div>
+
+<main id="app">
+<!-- ============================================================ TODAY -->
+<section class="page" id="page-home">
+  <div class="hero">
+    <div class="hero-text">
+      <span class="pill live"><i></i><span data-i18n="live">Official mandi data · updated daily</span></span>
+      <h1 data-i18n="hero_title">What should vegetables cost in Hyderabad today?</h1>
+      <p class="lead" data-i18n="hero_sub">FarmToPlate reads every price reported by Telangana's government markets and turns it into simple answers: is the shop fair, where should a farmer sell, and which price is about to jump.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#shop" data-i18n="cta_shop">🛒 Check a shop price</a>
+        <a class="btn ghost" href="#farm" data-i18n="cta_farm">👨‍🌾 I'm a farmer</a>
+      </div>
+      <div class="hero-stats" id="heroStats"></div>
+    </div>
+    <div class="hero-card" id="basketHero"></div>
+  </div>
+
+  <div class="section-head">
+    <h2 data-i18n="story_title">Today's market story</h2>
+    <span class="muted small" id="asOf"></span>
+  </div>
+  <div class="story" id="story"></div>
+
+  <div class="section-head">
+    <h2 data-i18n="board_title">Price board</h2>
+    <div class="row gap">
+      <div class="seg" id="boardMode">
+        <button class="on" data-mode="mandi" data-i18n="mode_mandi">Mandi (wholesale)</button>
+        <button data-mode="rbz" data-i18n="mode_rbz">Rythu Bazar</button>
+      </div>
+      <button class="btn small wa" id="shareBtn" data-i18n="share">Share on WhatsApp</button>
+    </div>
+  </div>
+  <p class="muted small" data-i18n="board_hint">Prices in ₹ per kg. Tap a vegetable to see its full history, best months and best weekday.</p>
+  <div class="board" id="board"></div>
+</section>
+
+<!-- ============================================================ SHOPPERS -->
+<section class="page" id="page-shop" hidden>
+  <div class="page-head">
+    <span class="eyebrow">🛒 <span data-i18n="nav_shop">Shoppers</span></span>
+    <h1 data-i18n="shop_title">Never overpay for vegetables again</h1>
+    <p class="lead" data-i18n="shop_sub">Check a shop's price in seconds, plan your weekly bill, and know the cheapest month and day to buy.</p>
+  </div>
+
+  <div class="grid two">
+    <div class="card">
+      <h3 data-i18n="fpc_title">Fair Price Check</h3>
+      <p class="muted small" data-i18n="fpc_hint">Pick the vegetable and type what the shop is asking.</p>
+      <div class="chips" id="fpcVeg"></div>
+      <div class="row gap wrap mt">
+        <label class="field grow"><span data-i18n="shop_price">Shop price (₹)</span>
+          <input type="number" id="fpcPrice" min="1" step="1" inputmode="decimal" placeholder="40"></label>
+        <label class="field"><span data-i18n="for_qty">For</span>
+          <select id="fpcUnit">
+            <option value="1">1 kg</option><option value="0.5">½ kg</option><option value="0.25">250 g (pav)</option>
+          </select></label>
+      </div>
+      <div id="fpcOut" class="fpc-out"></div>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="basket_title">My weekly basket</h3>
+      <p class="muted small" data-i18n="basket_hint">Set how much your family buys in a week. We estimate a fair shop bill from today's mandi prices.</p>
+      <div id="basketRows" class="basket-rows"></div>
+      <div id="basketTotal" class="basket-total"></div>
+    </div>
+  </div>
+
+  <div class="card mt">
+    <div class="row between wrap gap">
+      <div><h3 data-i18n="when_title">When is it cheapest?</h3>
+        <p class="muted small" data-i18n="when_hint">100 = the yearly normal price. Green months are cheaper, red months are costlier.</p></div>
+      <select id="whenVeg" class="select"></select>
+    </div>
+    <div class="grid two-1">
+      <div><div id="calStrip" class="cal"></div><div id="chartWeekday" class="chart sm"></div></div>
+      <div id="whenText" class="when-text"></div>
+    </div>
+  </div>
+
+  <div class="card mt">
+    <div class="row between wrap gap">
+      <div><h3 data-i18n="diary_title">My price diary</h3>
+        <p class="muted small" data-i18n="diary_hint">Note what you paid. FarmToPlate shows how it compares with the mandi. Saved only on this device.</p></div>
+      <button class="btn small ghost" id="diaryClear" data-i18n="clear">Clear</button>
+    </div>
+    <div class="row gap wrap">
+      <select id="diaryVeg" class="select"></select>
+      <input type="number" id="diaryPrice" class="input" placeholder="₹ per kg" min="1">
+      <input type="text" id="diaryShop" class="input" placeholder="Shop / area (optional)" maxlength="40">
+      <button class="btn primary small" id="diaryAdd" data-i18n="add">Add</button>
+    </div>
+    <div id="diaryOut" class="mt"></div>
+  </div>
+</section>
+
+<!-- ============================================================ FARMERS -->
+<section class="page" id="page-farm" hidden>
+  <div class="page-head">
+    <span class="eyebrow">👨‍🌾 <span data-i18n="nav_farm">Farmers</span></span>
+    <h1 data-i18n="farm_title">Sell smarter, earn more</h1>
+    <p class="lead" data-i18n="farm_sub">See which mandi pays the most after transport, whether to sell now or wait, and when to sow so you harvest into a good price.</p>
+  </div>
+
+  <div class="card">
+    <h3 data-i18n="sell_title">Where should I sell?</h3>
+    <div class="row gap wrap">
+      <label class="field"><span data-i18n="vegetable">Vegetable</span><select id="wsVeg"></select></label>
+      <label class="field"><span data-i18n="my_district">My district</span><select id="wsHome"></select></label>
+      <label class="field"><span><span data-i18n="quantity">Quantity</span>: <b id="wsQtyLbl">10</b> quintals</span>
+        <input type="range" id="wsQty" min="1" max="100" value="10"></label>
+      <label class="field"><span data-i18n="transport">Transport ₹ / quintal / km</span>
+        <input type="number" id="wsRate" value="2" min="0" step="0.5"></label>
+    </div>
+    <div id="wsBest" class="best-banner"></div>
+    <div class="grid two mt">
+      <div id="wsMap" class="map"></div>
+      <div id="wsTable" class="table-wrap"></div>
+    </div>
+    <p class="muted small mt" data-i18n="ws_note">Distance is road-estimated between district centres (straight line × 1.3). Prices are each mandi's average over its latest 14 days.</p>
+  </div>
+
+  <div class="grid two mt">
+    <div class="card">
+      <div class="row between wrap gap"><h3 data-i18n="wait_title">Sell now or wait?</h3><select id="fcVeg" class="select"></select></div>
+      <div id="fcAdvice"></div>
+      <div id="chartForecast" class="chart"></div>
+      <p class="muted small" data-i18n="fc_note">Holt-Winters forecast on weekly prices. The shaded band is the error measured on the last 8 weeks it did not see.</p>
+    </div>
+    <div class="card">
+      <h3 data-i18n="sow_title">Harvest planner</h3>
+      <p class="muted small" data-i18n="sow_hint">If you sow today, when will you harvest, and what are prices usually like then?</p>
+      <label class="field"><span data-i18n="vegetable">Vegetable</span><select id="sowVeg"></select></label>
+      <div id="sowOut"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ GOVERNMENT -->
+<section class="page" id="page-gov" hidden>
+  <div class="page-head">
+    <span class="eyebrow">🏛️ <span data-i18n="nav_gov">Government</span></span>
+    <h1 data-i18n="gov_title">Price watch for Telangana</h1>
+    <p class="lead" data-i18n="gov_sub">Early warning for price spikes, unstable districts and unfair gaps between markets, so action can start before people feel it.</p>
+  </div>
+  <div class="kpis" id="govKpis"></div>
+
+  <div class="section-head"><h2 data-i18n="alerts_title">Spike early warning</h2>
+    <span class="muted small" data-i18n="alerts_hint">This week vs the normal of the previous 90 days (z-score)</span></div>
+  <div class="alerts" id="alerts"></div>
+
+  <div class="grid two mt">
+    <div class="card"><h3 data-i18n="map_title">Where prices are least stable</h3>
+      <p class="muted small" data-i18n="map_hint">Bigger, redder circles = prices swing more (coefficient of variation, last 12 months).</p>
+      <div id="volMap" class="map"></div></div>
+    <div class="card"><h3 data-i18n="markup_title">Mandi → Rythu Bazar markup</h3>
+      <p class="muted small" data-i18n="markup_hint">How much more Rythu Bazars charge than the wholesale mandi in the same week.</p>
+      <div id="chartMarkup" class="chart"></div></div>
+  </div>
+  <div class="grid two mt">
+    <div class="card"><h3 data-i18n="gap_title">Same day, different price</h3>
+      <p class="muted small" data-i18n="gap_hint">Average gap between the cheapest and costliest mandi on the same day (last 30 days). Big gaps mean farmers lack price information.</p>
+      <div id="chartGap" class="chart"></div></div>
+    <div class="card"><h3 data-i18n="seg_title">Market groups (K-means)</h3>
+      <p class="muted small" data-i18n="seg_hint">Each dot is a market. Right = costlier than the state average. Higher = prices jump around more.</p>
+      <div id="chartSeg" class="chart"></div></div>
+  </div>
+  <div class="grid two mt">
+    <div class="card"><h3 data-i18n="basketidx_title">Family basket cost over time</h3>
+      <p class="muted small" data-i18n="basketidx_hint">A week of vegetables for a family of four, at mandi prices. A simple local inflation tracker.</p>
+      <div id="chartBasket" class="chart"></div></div>
+    <div class="card"><h3 data-i18n="corr_title">Which prices move together?</h3>
+      <p class="muted small" data-i18n="corr_hint">Correlation of daily price changes. Vegetables that move together can be watched together.</p>
+      <div id="chartCorr" class="chart"></div></div>
+  </div>
+  <div class="card mt brief">
+    <div class="row between wrap gap"><h3 data-i18n="brief_title">This week's brief</h3>
+      <button class="btn small ghost" id="copyBrief" data-i18n="copy">Copy</button></div>
+    <div id="brief"></div>
+  </div>
+</section>
+
+<!-- ============================================================ DATA LAB -->
+<section class="page" id="page-lab" hidden>
+  <div class="page-head">
+    <span class="eyebrow">🧪 <span data-i18n="nav_lab">Data Lab</span></span>
+    <h1 data-i18n="lab_title">Ask the data anything, in SQL</h1>
+    <p class="lead" data-i18n="lab_sub">The whole database runs inside your browser. Pick a business question or write your own query. Nothing is sent anywhere.</p>
+  </div>
+  <div class="pipeline" id="pipeline"></div>
+  <div class="lab">
+    <aside class="card schema" id="schema"><div class="muted small">Loading database…</div></aside>
+    <div class="card editor-card">
+      <div class="chips examples" id="examples"></div>
+      <textarea id="sql" spellcheck="false" aria-label="SQL query">SELECT commodity, ROUND(AVG(price_per_kg), 1) AS avg_rs_per_kg, COUNT(*) AS records
+FROM v_mandi
+WHERE date >= DATE((SELECT MAX(date) FROM prices), '-30 day')
+GROUP BY commodity
+ORDER BY avg_rs_per_kg DESC;</textarea>
+      <div class="row between wrap gap">
+        <span class="muted small" id="sqlStatus">Ctrl / ⌘ + Enter to run</span>
+        <div class="row gap"><button class="btn small ghost" id="sqlCsv" disabled>⬇ CSV</button>
+          <button class="btn primary small" id="sqlRun" disabled>▶ Run</button></div>
+      </div>
+      <div id="sqlOut" class="table-wrap result"></div>
+    </div>
+  </div>
+  <div class="card mt">
+    <h3 data-i18n="quality_title">Data quality log</h3>
+    <p class="muted small" data-i18n="quality_hint">Every cleaning step, and how many rows it changed. Nothing is hidden.</p>
+    <div id="quality" class="table-wrap"></div>
+  </div>
+</section>
+
+<!-- ============================================================ ABOUT -->
+<section class="page" id="page-about" hidden>
+  <div class="page-head">
+    <span class="eyebrow">ℹ️ <span data-i18n="nav_about">About</span></span>
+    <h1 data-i18n="about_title">Why FarmToPlate exists</h1>
+  </div>
+  <div class="grid two">
+    <div class="card prose">
+      <p id="aboutHook"></p>
+      <p>Farmers rarely know which mandi pays best today, shoppers cannot tell a fair price from an unfair one, and price spikes are noticed only after families feel them.</p>
+      <p>The government already publishes every mandi price, every day, on <a href="https://data.gov.in" target="_blank" rel="noopener">data.gov.in</a>. FarmToPlate turns that raw feed into answers for three people:</p>
+      <ul>
+        <li><b>The shopper</b>: is this price fair, and when is it cheapest?</li>
+        <li><b>The farmer</b>: where do I earn the most after transport, and should I wait?</li>
+        <li><b>The government</b>: which price is about to spike, and where are markets unfair?</li>
+      </ul>
+    </div>
+    <div class="card prose">
+      <h3>Honest limits</h3>
+      <ul id="limits">
+        <li>Mandi prices are <b>wholesale</b>. Shop prices are higher because of transport, wastage and margin, so the fair band allows for that.</li>
+        <li>The data starts in November 2025. Season patterns are based on about one year and improve as daily data is added.</li>
+        <li>Distances use district centres, not exact market locations.</li>
+        <li>Forecasts are estimates and show their own measured error.</li>
+      </ul>
+      <p class="muted small" id="sourceLine"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Vegetable detail drawer -->
+<div class="drawer-bg" id="drawerBg" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-modal="true">
+  <button class="icon-btn close" id="drawerClose" aria-label="Close">✕</button>
+  <div id="drawerBody"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<footer class="foot">
+  <span>🥕 FarmToPlate · <span data-i18n="foot">Built on official Agmarknet data from data.gov.in</span></span>
+  <span class="muted small"><span id="builtAt"></span> · <a href="https://github.com/TenetiSrujana/FarmToPlate" target="_blank" rel="noopener">Source code</a></span>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-wasm.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
