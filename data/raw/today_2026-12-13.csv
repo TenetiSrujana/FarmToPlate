@@ -1,0 +1,21 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price
+Telangana,Siddipet,Vantamamidi APMC,Tomato,Tomato,Local,13/12/2026,600,600,600.0
+Telangana,Siddipet,Vantamamidi APMC,Onion Green,Onion Green,Local,13/12/2026,1000,1600,1300.0
+Telangana,Siddipet,Bejjenki APMC,Paddy(Fine/Superfine/Grade A),Common,FAQ,13/12/2026,2450,2450,2450.0
+Telangana,Siddipet,Vantamamidi APMC,French Beans(Frasbean),French Beans (Frasbean),Local,13/12/2026,2500,3500,3000.0
+Telangana,Siddipet,Vantamamidi APMC,Ridgeguard(Tori),Ridgeguard(Tori),Local,13/12/2026,2000,3000,2500.0
+Telangana,Khammam,"Sattupalli (Ramalayam),RBZ",Tomato,Tomato,FAQ,13/12/2026,3000,3000,3000.0
+Telangana,Siddipet,Vantamamidi APMC,Field Pea,Field Pea,Local,13/12/2026,2000,3000,2500.0
+Telangana,Siddipet,Vantamamidi APMC,Bhindi(Ladies Finger),Bhindi,Local,13/12/2026,2500,3500,3000.0
+Telangana,Peddapalli,Dharmaram APMC,Paddy(Fine/Superfine/Grade A),B P T,Non-FAQ,13/12/2026,2700,3000,2895.65
+Telangana,Siddipet,Vantamamidi APMC,Green Chilli,Green Chilly,Local,13/12/2026,2000,2000,2000.0
+Telangana,Siddipet,Vantamamidi APMC,Cabbage,Cabbage,Local,13/12/2026,600,600,600.0
+Telangana,Siddipet,Vantamamidi APMC,Groundnut pods(raw),Groundnut pods (raw),Local,13/12/2026,3000,3500,3250.0
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,Deshi,FAQ,13/12/2026,3000,3000,3000.0
+Telangana,Mancherial,Mancherial APMC,Cotton,Cotton (Unginned),Non-FAQ,13/12/2026,9500,9500,9500.0
+Telangana,Rajanna Siricilla,Sircilla APMC,Paddy(Fine/Superfine/Grade A),1001,Local,13/12/2026,2500,3000,2500.0
+Telangana,Siddipet,Vantamamidi APMC,Bitter gourd,Bitter Gourd,Local,13/12/2026,2000,2500,2250.0
+Telangana,Siddipet,Vantamamidi APMC,Potato,Potato,Local,13/12/2026,1200,1500,1350.0
+Telangana,Siddipet,Vantamamidi APMC,Brinjal,Brinjal,Local,13/12/2026,1200,1800,1500.0
+Telangana,Siddipet,Vantamamidi APMC,Cucumbar(Kheera),Cucumbar,Local,13/12/2026,600,1200,900.0
+Telangana,Siddipet,Vantamamidi APMC,Bottle gourd,Bottle Gourd,Local,13/12/2026,500,800,650.0
