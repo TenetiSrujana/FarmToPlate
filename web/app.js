@@ -651,7 +651,7 @@ async function renderLab() {
     ["02 · CLEAN", "pandas", `${D.quality.length} logged rules: aliases, duplicates, MAD outliers`],
     ["03 · LOAD", "SQLite", "Fact + dimension tables and 9 SQL views"],
     ["04 · ANALYSE", "Python stats & ML", "Kruskal-Wallis, Holt-Winters, z-scores, K-means"],
-    ["05 · PUBLISH", "GitHub Actions", "Rebuilds the data and this site every morning"],
+    ["05 · PUBLISH", "Daily job + GitHub Actions", "Downloads new prices every morning and republishes this site"],
   ].map(([n, b, p]) => `<div class="step"><span class="n">${n}</span><b>${b}</b><p>${p}</p></div>`).join("");
   $("#quality").innerHTML = table(Object.keys(D.quality[0] || {}), D.quality.map((r) => Object.values(r)));
   $("#examples").innerHTML = D.sql_examples.map((e, i) => `<button class="chip" data-i="${i}" title="${esc(e.title)}">${esc(e.title.split(".")[0])}: ${esc(e.title.replace(/^Q\d+\.\s*/, "").replace(/\s*\([^()]*\)$/, "").slice(0, 46))}</button>`).join("");

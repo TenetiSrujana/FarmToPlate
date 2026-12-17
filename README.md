@@ -61,7 +61,7 @@ Everything above, plus:
 | **Website** (HTML, CSS, JavaScript, ECharts, Leaflet maps, sql.js) built from Python-exported JSON | `web/` |
 | **Excel reporting**: formatted tables, pivot matrix, colour scales, conditional formatting, native charts, formulas | `reports/build_excel.py` |
 | **Jupyter notebook** with full exploratory analysis | `notebooks/` |
-| **Automation**: daily refresh with **GitHub Actions** | `.github/workflows/daily_update.yml` |
+| **Automation**: daily download on a schedule (`update_and_publish.sh`) and automatic publishing with **GitHub Actions** | `.github/workflows/daily_update.yml` |
 | **Testing** of cleaning rules (pytest) | `tests/` |
 
 ---
@@ -86,7 +86,7 @@ FarmToPlate/
 ├── reports/build_excel.py     Excel report
 ├── notebooks/                 analysis notebook
 ├── tests/                     cleaning tests
-├── .github/workflows/         daily auto-update + website publish
+├── .github/workflows/         publishes the website on every push
 └── run_all.sh                 one command to run everything
 ```
 
@@ -121,9 +121,8 @@ python -m http.server 8000 -d web    # website at http://localhost:8000
 ### 🚀 Put the website online (free, GitHub Pages)
 1. Push the project to GitHub.
 2. In the repository: **Settings → Pages → Source: GitHub Actions**.
-3. **Settings → Secrets and variables → Actions → New repository secret**: name `DATA_GOV_API_KEY`, value = your key.
-4. **Actions → Daily price update → Run workflow**. After it finishes, the site is live at `https://<your-username>.github.io/FarmToPlate/` and refreshes every morning at 9:00 IST.
-5. **Fresh prices:** data.gov.in often blocks servers outside India, including GitHub's. If the morning job can't download, run `./update_and_publish.sh` on your own computer. It downloads today's prices, rebuilds everything and pushes, and the site updates in about 2 minutes.
+3. **Actions → Publish website → Run workflow**. After it finishes, the site is live at `https://<your-username>.github.io/FarmToPlate/`. Every later push publishes it again.
+4. **Fresh prices every day:** data.gov.in refuses most connections from servers outside India, including GitHub's, so the download runs on your own computer. `./update_and_publish.sh` downloads today's prices, rebuilds everything, tests it and pushes, and the site updates about 2 minutes later. On a Mac it can run by itself every morning with a `launchd` job.
 
 ### 🔑 Faster downloads with your own free API key
 The built-in public sample key returns only 10 rows per request and allows one request at a time, so a full download takes hours. Register free at [data.gov.in](https://data.gov.in) (login with Jan Parichay), open **My Account → API Key → Generate Key**, then:
