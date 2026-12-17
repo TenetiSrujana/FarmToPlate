@@ -10,7 +10,6 @@ Run:  python -m web.export
 """
 import json
 import math
-import shutil
 import sqlite3
 import sys
 from datetime import datetime, timezone

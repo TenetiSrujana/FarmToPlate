@@ -9,7 +9,6 @@ conditional formatting on alerts, native Excel charts, formulas and frozen heade
 import sys
 from pathlib import Path
 
-import pandas as pd
 from openpyxl import Workbook
 from openpyxl.chart import BarChart, LineChart, Reference
 from openpyxl.formatting.rule import CellIsRule, ColorScaleRule
