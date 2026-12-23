@@ -1,0 +1,26 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price
+Telangana,Siddipet,Vantamamidi APMC,French Beans(Frasbean),French Beans (Frasbean),Local,23/12/2026,2500,3500,3000
+Telangana,Siddipet,Vantamamidi APMC,Onion Green,Onion Green,Local,23/12/2026,800,1000,900
+Telangana,Siddipet,Vantamamidi APMC,Groundnut pods(raw),Groundnut pods (raw),Local,23/12/2026,4000,5000,4500
+Telangana,Siddipet,Vantamamidi APMC,Brinjal,Brinjal,Local,23/12/2026,1200,2400,1800
+Telangana,Siddipet,Vantamamidi APMC,Field Pea,Field Pea,Local,23/12/2026,2000,3000,2500
+Telangana,Siddipet,Vantamamidi APMC,Ridgeguard(Tori),Ridgeguard(Tori),Local,23/12/2026,3000,3500,3250
+Telangana,Khammam,Sattupally APMC,Paddy(Fine/Superfine/Grade A),Samba Masuri,Non-FAQ,23/12/2026,2500,3000,2900
+Telangana,Nalgonda,Nakrekal APMC,Lime,Lime,Local,23/12/2026,500,4000,1500
+Telangana,Siddipet,Vantamamidi APMC,Bhindi(Ladies Finger),Bhindi,Local,23/12/2026,2500,4000,3250
+Telangana,Siddipet,Vantamamidi APMC,Cabbage,Cabbage,Local,23/12/2026,500,800,650
+Telangana,Siddipet,Vantamamidi APMC,Bitter gourd,Bitter Gourd,Local,23/12/2026,2000,2500,2250
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Samba Masuri,FAQ,23/12/2026,3500,3500,3500
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Swarna Masuri (New),FAQ,23/12/2026,3000,3000,3000
+Telangana,Siddipet,Vantamamidi APMC,Tomato,Tomato,Local,23/12/2026,500,500,500
+Telangana,Siddipet,Vantamamidi APMC,Potato,Potato,Local,23/12/2026,800,1200,1000
+Telangana,Siddipet,Vantamamidi APMC,Green Chilli,Green Chilly,Local,23/12/2026,3000,3000,3000
+Telangana,Siddipet,Vantamamidi APMC,Bottle gourd,Bottle Gourd,Local,23/12/2026,500,500,500
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Cotton,Cotton (Unginned),FAQ,23/12/2026,9200,9200,9200
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Water Melon,Water Melon,Local,23/12/2026,500,500,500
+Telangana,Bhadradri Kothagudem,Dammapet APMC,Paddy(Common),Paddy,FAQ,23/12/2026,2600,2600,2600
+Telangana,Khammam,"Sattupalli (Ramalayam),RBZ",Tomato,Tomato,FAQ,23/12/2026,2000,2000,2000
+Telangana,Siddipet,Bejjenki APMC,Paddy(Fine/Superfine/Grade A),Common,FAQ,23/12/2026,2450,2450,2450
+Telangana,Siddipet,Vantamamidi APMC,Cucumbar(Kheera),Cucumbar,Local,23/12/2026,800,1500,1150
+Telangana,Hyderabad,"Alwal,RBZ",Bhindi(Ladies Finger),Bhindi,FAQ,23/12/2026,4000,4000,4000
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,Deshi,FAQ,23/12/2026,2000,2000,2000
