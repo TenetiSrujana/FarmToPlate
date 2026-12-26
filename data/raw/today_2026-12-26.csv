@@ -1,0 +1,20 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price
+Telangana,Siddipet,Vantamamidi APMC,Cucumbar(Kheera),Cucumbar,Local,26/12/2026,800,1200,1000
+Telangana,Siddipet,Vantamamidi APMC,Brinjal,Brinjal,Local,26/12/2026,1500,2500,2000
+Telangana,Siddipet,Vantamamidi APMC,Cabbage,Cabbage,Local,26/12/2026,500,700,600
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Samba Masuri,FAQ,26/12/2026,3500,3500,3500
+Telangana,Siddipet,Vantamamidi APMC,Tomato,Tomato,Local,26/12/2026,500,500,500
+Telangana,Siddipet,Vantamamidi APMC,Bottle gourd,Bottle Gourd,Local,26/12/2026,500,500,500
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Cotton,Cotton (Unginned),FAQ,26/12/2026,9200,9200,9200
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Swarna Masuri (New),FAQ,26/12/2026,3000,3000,3000
+Telangana,Siddipet,Bejjenki APMC,Cotton,Bunny,FAQ,26/12/2026,8850,8850,8850
+Telangana,Rajanna Siricilla,Sircilla APMC,Paddy(Fine/Superfine/Grade A),1001,Local,26/12/2026,2500,3000,2500
+Telangana,Siddipet,Vantamamidi APMC,Bitter gourd,Bitter Gourd,Local,26/12/2026,2500,3000,2750
+Telangana,Siddipet,Vantamamidi APMC,Potato,Potato,Local,26/12/2026,700,1000,850
+Telangana,Siddipet,Vantamamidi APMC,Green Chilli,Green Chilly,Local,26/12/2026,2000,2000,2000
+Telangana,Siddipet,Vantamamidi APMC,Bhindi(Ladies Finger),Bhindi,Local,26/12/2026,3000,3500,3250
+Telangana,Siddipet,Vantamamidi APMC,Field Pea,Field Pea,Local,26/12/2026,2000,3000,2500
+Telangana,Siddipet,Vantamamidi APMC,French Beans(Frasbean),French Beans (Frasbean),Local,26/12/2026,2500,3500,3000
+Telangana,Siddipet,Vantamamidi APMC,Ridgeguard(Tori),Ridgeguard(Tori),Local,26/12/2026,2500,4000,3250
+Telangana,Siddipet,Vantamamidi APMC,Onion Green,Onion Green,Local,26/12/2026,800,1200,1000
+Telangana,Siddipet,Vantamamidi APMC,Groundnut pods(raw),Groundnut pods (raw),Local,26/12/2026,4000,5000,4500
