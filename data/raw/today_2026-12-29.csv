@@ -1,0 +1,66 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Swarna Masuri (New),FAQ,29/12/2026,3000,3000,3000
+Telangana,Siddipet,Vantamamidi APMC,Tomato,Tomato,Local,29/12/2026,500,500,500
+Telangana,Siddipet,Vantamamidi APMC,Green Chilli,Green Chilly,Local,29/12/2026,2000,2000,2000
+Telangana,Siddipet,Vantamamidi APMC,Field Pea,Field Pea,Local,29/12/2026,2000,3000,2500
+Telangana,Siddipet,Vantamamidi APMC,Groundnut pods(raw),Groundnut pods (raw),Local,29/12/2026,3500,5000,4250
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Ladies Finger,Ladies Finger,Grade A,29/12/2026,4500,4500,4500
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Green Chilli,Green Chilly,Grade A,29/12/2026,3500,3500,3500
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Bitter gourd,Bitter Gourd,Grade A,29/12/2026,4000,4000,4000
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Onion,Onion,Grade A,29/12/2026,2500,2500,2500
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cluster beans,Cluster Beans,Grade A,29/12/2026,3500,3500,3500
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Snakeguard,Snakeguard,Grade A,29/12/2026,1300,1300,1300
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",French Beans(Frasbean),Other,Grade A,29/12/2026,4500,4500,4500
+Telangana,Siddipet,Vantamamidi APMC,Bitter gourd,Bitter Gourd,Local,29/12/2026,2000,3500,2750
+Telangana,Mahbubnagar,Badepally APMC,Groundnut,Local,Local,29/12/2026,3369,9491,8221
+Telangana,Mahbubnagar,Badepally APMC,Maize,Local,Local,29/12/2026,2601,2921,2921
+Telangana,Bhadradri Kothagudem,Yellandu APMC,Maize,Other,Local,29/12/2026,2300,2500,2400
+Telangana,Karimnagar,Huzzurabad APMC,Paddy(Fine/Superfine/Grade A),MTU-1010,FAQ,29/12/2026,2461,2461,2461
+Telangana,Karimnagar,V.Saidapur APMC,Paddy(Fine/Superfine/Grade A),1001,Non-FAQ,29/12/2026,2441,2441,2441
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Tomato,Other,Grade A,29/12/2026,1500,1500,1500
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Carrot,Carrot,Grade A,29/12/2026,1900,1900,1900
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Wild Cucumber,Wild Cucumber,Grade A,29/12/2026,1500,1500,1500
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Colacasia,Colacasia,Grade A,29/12/2026,5000,5000,5000
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Drumstick,Drumstick,Grade A,29/12/2026,8000,8000,8000
+Telangana,Siddipet,Vantamamidi APMC,Cucumbar(Kheera),Cucumbar,Local,29/12/2026,1000,1500,1250
+Telangana,Siddipet,Vantamamidi APMC,Brinjal,Brinjal,Local,29/12/2026,1000,1500,1250
+Telangana,Siddipet,Vantamamidi APMC,French Beans(Frasbean),French Beans (Frasbean),Local,29/12/2026,3000,4000,3500
+Telangana,Siddipet,Vantamamidi APMC,Cabbage,Cabbage,Local,29/12/2026,500,700,600
+Telangana,Siddipet,Vantamamidi APMC,Onion Green,Onion Green,Local,29/12/2026,800,1300,1050
+Telangana,Hanumakonda,Kamalapur APMC,Paddy(Fine/Superfine/Grade A),MTU-1010,FAQ,29/12/2026,2461,2461,2461
+Telangana,Karimnagar,V.Saidapur APMC,Paddy(Fine/Superfine/Grade A),MTU-1010,FAQ,29/12/2026,2461,2461,2461
+Telangana,Adilabad,Jainath APMC,Maize,Deshi Red,FAQ,29/12/2026,2800,2900,2850
+Telangana,Adilabad,Jainath APMC,Cotton,CO-2 (Unginned),FAQ,29/12/2026,9300,9500,9400
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Bottle gourd,Bottle Gourd,Grade A,29/12/2026,1300,1300,1300
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Little gourd(Kundru),Little gourd (Kundru),Grade A,29/12/2026,2800,2800,2800
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cucumbar(Kheera),Other,Grade A,29/12/2026,2300,2300,2300
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Samba Masuri,FAQ,29/12/2026,3500,3500,3500
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Cotton,Cotton (Unginned),FAQ,29/12/2026,9200,9200,9200
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Wood,Eucalyptus,FAQ,29/12/2026,400,400,400
+Telangana,Nalgonda,Nakrekal APMC,Lime,Lime,Local,29/12/2026,500,5000,1500
+Telangana,Siddipet,Vantamamidi APMC,Bottle gourd,Bottle Gourd,Local,29/12/2026,800,800,800
+Telangana,Khammam,"Sattupalli (Ramalayam),RBZ",Tomato,Tomato,FAQ,29/12/2026,2600,2600,2600
+Telangana,Siddipet,Bejjenki APMC,Paddy(Fine/Superfine/Grade A),Common,FAQ,29/12/2026,2450,2450,2450
+Telangana,Khammam,Sattupally APMC,Paddy(Fine/Superfine/Grade A),Samba Masuri,Non-FAQ,29/12/2026,2500,3000,2900
+Telangana,Siddipet,Dubbak APMC,Paddy(Fine/Superfine/Grade A),I.R. 64,FAQ,29/12/2026,2500,2500,2500
+Telangana,Bhadradri Kothagudem,Nuguru Charla APMC,Paddy(Fine/Superfine/Grade A),1001,FAQ,29/12/2026,2300,2500,2400
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Ridgeguard(Tori),Ridgeguard(Tori),Grade A,29/12/2026,4500,4500,4500
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cauliflower,Cauliflower,Grade A,29/12/2026,1500,1500,1500
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Banana - Green,Banana - Green,Grade A,29/12/2026,4000,4000,4000
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Elephant Yam(Suran)/Amorphophallus,Elephant Yam (Suran),Grade A,29/12/2026,3500,3500,3500
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Beetroot,Beetroot,Grade A,29/12/2026,2300,2300,2300
+Telangana,Siddipet,Vantamamidi APMC,Potato,Potato,Local,29/12/2026,800,1000,900
+Telangana,Siddipet,Vantamamidi APMC,Bhindi(Ladies Finger),Bhindi,Local,29/12/2026,2000,3000,2500
+Telangana,Siddipet,Vantamamidi APMC,Ridgeguard(Tori),Ridgeguard(Tori),Local,29/12/2026,2500,3000,2750
+Telangana,Mahbubnagar,Badepally APMC,Castor Seed,Caster,Local,29/12/2026,7232,7232,7232
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,Deshi,FAQ,29/12/2026,2600,2600,2600
+Telangana,Khammam,Nelakondapally APMC,Paddy(Fine/Superfine/Grade A),B P T,Grade Range-1,29/12/2026,2500,3000,2800
+Telangana,Adilabad,Boath APMC,Maize,Local,FAQ,29/12/2026,2800,2800,2800
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Brinjal,Brinjal,Grade A,29/12/2026,2300,2300,2300
+Telangana,Bhadradri Kothagudem,Nuguru Charla APMC,Cotton,170-CO2 (Unginned),FAQ,29/12/2026,9000,9100,9050
+Telangana,Bhadradri Kothagudem,Nuguru Charla APMC,Water Melon,Water Melon,Grade A,29/12/2026,580,600,590
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cabbage,Cabbage,Grade A,29/12/2026,1200,1200,1200
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Potato,Potato,Grade A,29/12/2026,2100,2100,2100
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Field Bean(Anumulu),Field Bean(Anumulu),Grade A,29/12/2026,4500,4500,4500
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Leafy Vegetable,Leafy Vegetables,Grade A,29/12/2026,3000,3000,3000
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Other green and fresh vegetables,Other,Grade A,29/12/2026,2000,2000,2000
