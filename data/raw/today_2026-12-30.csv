@@ -1,0 +1,29 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price
+Telangana,Siddipet,Vantamamidi APMC,Bitter gourd,Bitter Gourd,Local,30/12/2026,2000,3000,2500
+Telangana,Siddipet,Vantamamidi APMC,Groundnut pods(raw),Groundnut pods (raw),Local,30/12/2026,4000,5200,4600
+Telangana,Khammam,Nelakondapally APMC,Paddy(Fine/Superfine/Grade A),B P T,Grade Range-1,30/12/2026,2500,3000,2800
+Telangana,Siddipet,Vantamamidi APMC,Cabbage,Cabbage,Local,30/12/2026,500,800,650
+Telangana,Siddipet,Vantamamidi APMC,Potato,Potato,Local,30/12/2026,700,1000,850
+Telangana,Siddipet,Vantamamidi APMC,French Beans(Frasbean),French Beans (Frasbean),Local,30/12/2026,3000,4000,3500
+Telangana,Khammam,"Sattupalli (Ramalayam),RBZ",Tomato,Tomato,FAQ,30/12/2026,2600,2600,2600
+Telangana,Bhadradri Kothagudem,Yellandu APMC,Paddy(Common),Other,Local,30/12/2026,2600,2800,2700
+Telangana,Nalgonda,Nakrekal APMC,Lime,Lime,Local,30/12/2026,500,5000,1500
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Swarna Masuri (New),FAQ,30/12/2026,3000,3000,3000
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Samba Masuri,FAQ,30/12/2026,3500,3500,3500
+Telangana,Bhadradri Kothagudem,Nuguru Charla APMC,Paddy(Fine/Superfine/Grade A),1001,FAQ,30/12/2026,2300,2500,2400
+Telangana,Karimnagar,V.Saidapur APMC,Paddy(Fine/Superfine/Grade A),1001,Non-FAQ,30/12/2026,2441,2441,2441
+Telangana,Siddipet,Vantamamidi APMC,Tomato,Tomato,Local,30/12/2026,500,500,500
+Telangana,Siddipet,Vantamamidi APMC,Cucumbar(Kheera),Cucumbar,Local,30/12/2026,1400,2200,1800
+Telangana,Siddipet,Vantamamidi APMC,Ridgeguard(Tori),Ridgeguard(Tori),Local,30/12/2026,2000,2500,2250
+Telangana,Siddipet,Vantamamidi APMC,Onion Green,Onion Green,Local,30/12/2026,1000,1000,1000
+Telangana,Bhadradri Kothagudem,Nuguru Charla APMC,Water Melon,Water Melon,Grade A,30/12/2026,580,600,590
+Telangana,Bhadradri Kothagudem,Yellandu APMC,Maize,Local,Local,30/12/2026,2300,2500,2400
+Telangana,Siddipet,Bejjenki APMC,Paddy(Fine/Superfine/Grade A),Common,FAQ,30/12/2026,2450,2450,2450
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Cotton,Cotton (Unginned),FAQ,30/12/2026,9300,9300,9300
+Telangana,Siddipet,Vantamamidi APMC,Brinjal,Brinjal,Local,30/12/2026,1000,2000,1500
+Telangana,Siddipet,Vantamamidi APMC,Bottle gourd,Bottle Gourd,Local,30/12/2026,500,600,550
+Telangana,Siddipet,Vantamamidi APMC,Bhindi(Ladies Finger),Bhindi,Local,30/12/2026,2000,2500,2250
+Telangana,Siddipet,Vantamamidi APMC,Field Pea,Field Pea,Local,30/12/2026,2400,3000,2700
+Telangana,Bhadradri Kothagudem,Nuguru Charla APMC,Cotton,170-CO2 (Unginned),FAQ,30/12/2026,9000,9100,9050
+Telangana,Karimnagar,V.Saidapur APMC,Paddy(Fine/Superfine/Grade A),MTU-1010,FAQ,30/12/2026,2461,2461,2461
+Telangana,Bhadradri Kothagudem,Yellandu APMC,Cotton,Farm (Unginned),Local,30/12/2026,8800,9000,8900
