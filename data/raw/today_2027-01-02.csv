@@ -1,0 +1,19 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price
+Telangana,Nalgonda,Nakrekal APMC,Lime,Lime,Local,02/01/2027,500,5000,1500
+Telangana,Siddipet,Vantamamidi APMC,Bottle gourd,Bottle Gourd,Local,02/01/2027,500,500,500
+Telangana,Siddipet,Vantamamidi APMC,Green Chilli,Green Chilly,Local,02/01/2027,2000,2000,2000
+Telangana,Siddipet,Vantamamidi APMC,Brinjal,Brinjal,Local,02/01/2027,1500,2000,1750
+Telangana,Siddipet,Vantamamidi APMC,Field Pea,Field Pea,Local,02/01/2027,2000,3000,2500
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Swarna Masuri (New),FAQ,02/01/2027,3000,3000,3000
+Telangana,Siddipet,Vantamamidi APMC,Potato,Potato,Local,02/01/2027,1000,1000,1000
+Telangana,Siddipet,Vantamamidi APMC,Bitter gourd,Bitter Gourd,Local,02/01/2027,2000,3000,2500
+Telangana,Siddipet,Vantamamidi APMC,Cucumbar(Kheera),Cucumbar,Local,02/01/2027,1400,2000,1700
+Telangana,Siddipet,Vantamamidi APMC,Bhindi(Ladies Finger),Bhindi,Local,02/01/2027,2000,2500,2250
+Telangana,Siddipet,Vantamamidi APMC,Cabbage,Cabbage,Local,02/01/2027,700,900,800
+Telangana,Siddipet,Vantamamidi APMC,Onion Green,Onion Green,Local,02/01/2027,1000,1000,1000
+Telangana,Siddipet,Vantamamidi APMC,Ridgeguard(Tori),Ridgeguard(Tori),Local,02/01/2027,2500,3000,2750
+Telangana,Bhadradri Kothagudem,Bhadrachalam APMC,Paddy(Fine/Superfine/Grade A),Samba Masuri,FAQ,02/01/2027,3500,3500,3500
+Telangana,Karimnagar,Huzzurabad APMC,Paddy(Fine/Superfine/Grade A),MTU-1010,FAQ,02/01/2027,2461,2461,2461
+Telangana,Siddipet,Vantamamidi APMC,French Beans(Frasbean),French Beans (Frasbean),Local,02/01/2027,3000,3000,3000
+Telangana,Siddipet,Vantamamidi APMC,Groundnut pods(raw),Groundnut pods (raw),Local,02/01/2027,3000,4500,3750
+Telangana,Hyderabad,"Alwal,RBZ",Beetroot,Beetroot,FAQ,02/01/2027,2100,2100,2100
